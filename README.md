@@ -4,6 +4,12 @@ A toolhead for the Trianglelab CHC XL hotend with dual 5015 part cooling. It is 
 
 <img src="images/monstrosity_redux.png" alt="CAD view of the assembled Monstrosity Redux toolhead" width="500">
 
+## In action
+
+<img src="images/printing.gif" alt="Monstrosity Redux printing small yellow parts" width="300">
+
+[Full video](images/printing.mp4)
+
 ## Features
 
 - Dual 5015 part cooling with separate left and right ducts
