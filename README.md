@@ -38,12 +38,13 @@ STL orientation is only a starting point. Check it in your slicer, especially fo
 
 ## Hardware
 
-This list is incomplete. Fasteners, heat-set inserts and the hotend fan size still need to be added.
+This list is incomplete. Fasteners and heat-set inserts still need to be added.
 
 | Item | Qty |
 |---|---|
 | Trianglelab CHC XL hotend | 1 |
-| 5015 blower fan | 2 |
+| 5015 blower fan (part cooling) | 2 |
+| 3010 axial fan (hotend, front) | 1 |
 | Orbiter 2 or 2.5 extruder (2.5 tested) | 1 |
 | Orbitool O2S toolhead board | 1 |
 | MGN12H or MGN9H carriage | 1 |
