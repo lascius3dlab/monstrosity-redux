@@ -62,4 +62,4 @@ For a 2-tool toolchanger built around this toolhead, see [Monstrosity Redux TC](
 
 ## License
 
-To be confirmed before release.
+Monstrosity Redux by lascius3dlab is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may print, share and remix it with credit, under the same license. **Commercial use, including selling the files or printed parts, is not allowed.** See `LICENSE`.
