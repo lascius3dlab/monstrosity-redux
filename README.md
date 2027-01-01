@@ -2,13 +2,15 @@
 
 A toolhead for the Trianglelab CHC XL hotend with dual 5015 part cooling. It is a continuation of the original Monstrosity toolhead, and every part is included as an editable STEP.
 
+> **Status: printed and running** with an Orbiter 2.5 extruder and an Orbitool O2S board.
+
 <img src="images/monstrosity_redux.png" alt="CAD view of the assembled Monstrosity Redux toolhead" width="500">
 
 ## In action
 
 <img src="images/printing.gif" alt="Monstrosity Redux printing small yellow parts" width="300">
 
-[Full video](images/printing.mp4)
+Shown with an Orbiter 2.5 and an Orbitool O2S board. [Full video](images/printing.mp4)
 
 ## Features
 
@@ -42,7 +44,8 @@ This list is incomplete. Fasteners, heat-set inserts and the hotend fan size sti
 |---|---|
 | Trianglelab CHC XL hotend | 1 |
 | 5015 blower fan | 2 |
-| Orbiter 2 or 2.5 extruder | 1 |
+| Orbiter 2 or 2.5 extruder (2.5 tested) | 1 |
+| Orbitool O2S toolhead board | 1 |
 | MGN12H or MGN9H carriage | 1 |
 | Cartographer probe (optional) | 1 |
 
